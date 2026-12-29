@@ -7,8 +7,7 @@ Un bouton « Partager », un bouton « Inviter », et des invités sans compte, 
 ## Installer
 
 ```bash
-composer config repositories.phacoshare vcs https://github.com/maxia-peuply/phacoshare-laravel
-composer require "phacoshare/laravel:^0.1@dev"
+composer require phacoshare/laravel
 ```
 
 Crée ta clé sur https://phacoshare.com/dev, puis dans `.env` :
